@@ -1,6 +1,4 @@
-# Creating interactives
-
-Interactives are a great resource for teaching and practicing concepts in the CSFG. These guidelines aim to keep consistency among interactives. It also allows developer to make modifications with ease.
+Interactives are a great resource for teaching and practicing concepts in the CSFG. The guidelines below aim to keep consistency among interactives. It also allows developers to make modifications to existing interactive with ease.
 
 ## Types of interactives
 
@@ -8,7 +6,7 @@ We have two types of interactives within the guide:
 
 **External:** These are interactives that run on a webpage by themselves. These are usually run in a full screen mode, and are accessed by a link from the guide.
 
-**Inline:** These interactives run within the chapter text, and are generally smaller examples. However, these interactives can be copied from outside the repository and still function by themselves.
+**Inline:** These interactives run within the chapter text and are generally smaller examples. However, these interactives can be copied from outside the repository and still function by themselves.
 
 
 ## Interactive requirements
@@ -22,7 +20,7 @@ A completed interactive requires the following to be included in the master bran
 - The interactive should be within a `<div>` with class `interactive` (see templates below).
 - Be easily accessible on desktop and mobile, or show a disclaimer that it is suited for desktop use only.
 - Abides by the repository contribution style guidelines.
-- Use Bootstrap for responsive design.
+- Uses Bootstrap for responsive design.
 
 For external interactives:
 - Accept a URL parameter `lang` for the current language (example `?lang=de`) that sets the interactive's language to the given value. If the translation for the interactive is not available, it defaults to English.
@@ -36,7 +34,7 @@ For inline interactives:
 We have provided a template folder for the creating new interactives called `base_files`, which can be found within the interactive folder.
 
     base_files/
-    ├──interactive.html
+    ├── interactive.html
     ├── img/
     ├── css/
     │   └── bootstrap.min.css
