@@ -1,1 +1,1 @@
-*Note: Documentation is still a WIP*
+*Note: Documentation is still a work in progress*
