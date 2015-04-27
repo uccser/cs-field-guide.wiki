@@ -82,7 +82,7 @@ Nested lists can be created by indenting each level by 2 spaces.
   2. Yet another point to consider.
 2. Item 2
   * A corollary that does not need to be ordered.
-    * This is indented four spaces, because it's two spaces further than the item above.
+    * This is indented four spaces, because it's two for each level.
     * You might want to consider making a new list by now.
 3. Item 3
 ```
@@ -94,7 +94,7 @@ Nested lists can be created by indenting each level by 2 spaces.
   2. Yet another point to consider.
 2. Item 2
   * A corollary that does not need to be ordered.
-    * This is indented four spaces, because it's two spaces further than the item above.
+    * This is indented four spaces, because it's two for each level.
     * You might want to consider making a new list by now.
 3. Item 3
 
@@ -107,7 +107,7 @@ Nested lists can be created by indenting each level by 2 spaces.
 
 [I'm an inline-style link with title](https://www.google.com "Google's Homepage")
 
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
+[I'm a relative reference to a repository file](../blob/master/LICENSE.md)
 ```
 
 ---
@@ -116,7 +116,7 @@ Nested lists can be created by indenting each level by 2 spaces.
 
 [I'm an inline-style link with title](https://www.google.com "Google's Homepage")
 
-[I'm a relative reference to a repository file](../blob/master/LICENSE)
+[I'm a relative reference to a repository file](../blob/master/LICENSE.md)
 
 ---
 
