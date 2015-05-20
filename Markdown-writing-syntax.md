@@ -236,6 +236,27 @@ This line is only separated by a single newline, so it's a separate line in the 
 
 ---
 
+### Math
+
+**Note this only renders in our output (not on GitHub editor)**
+
+To include math (either inline or as a block) use the following syntax. Math equations are rendered in MathJax using the LaTeX syntax. You can preview equations on [this website](http://www.tuhh.de/MathJax/test/sample-dynamic.html). A `{math}` block must be used when within a paragraph, and `{math_block}` must have a blank line before and after the equation, otherwise rendering errors occur.
+
+```
+This is inline math showing {math}2 + 3{math end}.
+
+This is a math block:
+
+{math_block}
+\begin{bmatrix} 
+s & 0 \\  
+0 & s \\  
+\end{bmatrix}
+{math_block end}
+```
+
+---
+
 ### Videos
 
 *Requires documentation*
