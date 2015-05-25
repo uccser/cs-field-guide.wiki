@@ -282,4 +282,4 @@ The following is valid Markdown syntax that will correctly render, however we wi
 
 ## Philosophy for syntax
 
-*Requires explanation*
+*Requires explanation from Jack*
