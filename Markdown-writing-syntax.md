@@ -167,7 +167,7 @@ Check out [Google's website](https://www.google.com).
 
 ---
 
-##### Glossary links
+#### Glossary links
 
 You can refer to a glossary term by linking to `glossary.html` and then including the glossary entry after a `#`. The glossary term is converted to lowercase, with spaces replaced with underscores and punctuation removed. Note the link text and the glossary term do not need to match. See the example below:
 
@@ -181,7 +181,7 @@ Find out more about [HyperText documents](glossary.html#hypertext) in the glossa
 
 ---
 
-##### Image links
+#### Image links
 
 You can link an image to a specific URL using the basic link syntax with the image syntax within the square brackets. See the example below:
 
