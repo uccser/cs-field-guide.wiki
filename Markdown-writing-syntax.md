@@ -188,7 +188,7 @@ You can link an image to a specific URL using the basic link syntax with the ima
 ```no-highlight
 Enjoy this amusing XKCD comic on Python.
 
-[{image xkcd_python.png](http://xkcd.com/353/)
+[{image xkcd_python.png}](http://xkcd.com/353/)
 ```
 
 Enjoy this amusing XKCD comic on Python.
