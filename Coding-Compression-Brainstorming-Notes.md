@@ -1,0 +1,11 @@
+- Insert ideas for brainstorm here, using the same syntax (space, dash, space, idea)
+- Develop javascript/html apps for topic, ideas?
+- extensive review of ideas in mae54_CS_Education_project_submission__Developing_a_Teacher_Resource_for_Achievement_Standard_2.44
+- dye16_CS_Education_project_submission__Class_Activity
+- www.i-programmer.info/babbages-bag/515-data-compression-the-dictionary-way.html
+- http://www.i-programmer.info/babbages-bag/213-information-theory.html
+- Huffman coding - can tree be made by balancing mobile?? see Abenteuer Informatik?
+- could develop something with BWT, "magic trick" paper version
+- use speed test to get speed of network, then estimate times with different compression
+- (Braille was a system that sped up reading with a disability) 
+- and stories about Shannon: http://www.cs4fn.org/electronicengineering/shannon.php
