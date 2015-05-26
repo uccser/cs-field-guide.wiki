@@ -112,24 +112,24 @@ These are links to pages within the Computer Science Field Guide. These links wi
 
 ##### Chapters
 
-You can refer to a chapter page by writing the chapter name with `.html` at the end. The chapter name is converted to lowercase, with spaces replaced with underscores and punctuation removed. See the examples below:
+You can refer to a chapter page by writing the chapter name with `.html` at the end. The chapter name is converted to lowercase, with spaces replaced with dashes, and punctuation removed. See the examples below:
 
 ```no-highlight
 Check out the [Algorithms chapter](algorithms.html).
-Check out the [Network Communication Protocols chapter](network_communication_protocols.html).
+Check out the [Network Communication Protocols chapter](network-communication-protocols.html).
 ```
 
 *Note these links will not work on Github*
 
 Check out the [Algorithms chapter](algorithms.html).
 
-Check out the [Network Communication Protocols chapter](network_communication_protocols.html).
+Check out the [Network Communication Protocols chapter](network-communication-protocols.html).
 
 ---
 
 ##### Chapter Subsections
 
-You can refer to a subsection on a chapter page by following the same chapter syntax and then adding the subsection name at the end with a `#` separator, see examples below. All headers are subsections that have a link that can be linked to (called an anchor link). The subsection name is converted to lowercase, with spaces replaced with underscores and punctuation removed.
+You can refer to a subsection on a chapter page by following the same chapter syntax and then adding the subsection name at the end with a `#` separator, see examples below. All headers are subsections that have a link that can be linked to (called an anchor link). The subsection name is converted to lowercase, with spaces replaced with dashes, and punctuation removed.
 
 ```no-highlight
 Check out the [searching section](algorithms.html#searching) in the Algorithms chapter.
@@ -146,12 +146,12 @@ Check out the [searching section](algorithms.html#searching) in the Algorithms c
 The full link must given for appendices (due to the large range):
 
 ```no-highlight
-Check out the [Assessment Overview](/appendices/assessment_guides/new_zealand/assessment_guide_level_1_introduction.html).
+Check out the [Assessment Overview](/appendices/assessment-guides/new-zealand/assessment-guide-level-1-introduction.html).
 ```
 
 *Note this link will not work on Github*
 
-Check out the [Assessment Overview](/appendices/assessment_guides/new_zealand/assessment_guide_level_1_introduction.html).
+Check out the [Assessment Overview](/appendices/assessment-guides/new-zealand/assessment-guide-level-1-introduction.html).
 
 ---
 
@@ -169,7 +169,7 @@ Check out [Google's website](https://www.google.com).
 
 #### Glossary links
 
-You can refer to a glossary term by linking to `glossary.html` and then including the glossary entry after a `#`. The glossary term is converted to lowercase, with spaces replaced with underscores and punctuation removed. Note the link text and the glossary term do not need to match. See the example below:
+You can refer to a glossary term by linking to `glossary.html` and then including the glossary entry after a `#`. The glossary term is converted to lowercase, with spaces replaced with dashes, and punctuation removed. Note the link text and the glossary term do not need to match. See the example below:
 
 ```no-highlight
 Find out more about [HyperText documents](glossary.html#hypertext) in the glossary.
@@ -188,7 +188,7 @@ You can link an image to a specific URL using the basic link syntax with the ima
 ```no-highlight
 Enjoy this amusing XKCD comic on Python.
 
-[{image xkcd_python.png}](http://xkcd.com/353/)
+[{image xkcd-python.png}](http://xkcd.com/353/)
 ```
 
 Enjoy this amusing XKCD comic on Python.
@@ -318,19 +318,19 @@ This line is only separated by a single newline, so it's a separate line in the 
 
 **Note this only renders in our output (not on GitHub editor)**
 
-To include math (either inline or as a block) use the following syntax. Math equations are rendered in MathJax using the LaTeX syntax. You can preview equations on [this website](http://www.tuhh.de/MathJax/test/sample-dynamic.html). A `{math}` block must be used when within a paragraph, and `{math_block}` must have a blank line before and after the equation, otherwise rendering errors occur.
+To include math (either inline or as a block) use the following syntax. Math equations are rendered in MathJax using the LaTeX syntax. You can preview equations on [this website](http://www.tuhh.de/MathJax/test/sample-dynamic.html). A `{math}` block must be used when within a paragraph, and `{math-block}` must have a blank line before and after the equation, otherwise rendering errors occur.
 
 ```
 This is inline math showing {math}2 + 3{math end}.
 
 This is a math block:
 
-{math_block}
+{math-block}
 \begin{bmatrix} 
 s & 0 \\  
 0 & s \\  
 \end{bmatrix}
-{math_block end}
+{math-block end}
 ```
 
 ---
