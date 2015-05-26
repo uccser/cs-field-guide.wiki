@@ -193,7 +193,7 @@ Enjoy this amusing XKCD comic on Python.
 
 Enjoy this amusing XKCD comic on Python.
 
-![http://imgs.xkcd.com/comics/python.png](http://xkcd.com/353/)
+![XKCD Python Comic](http://imgs.xkcd.com/comics/python.png)
 
 ---
 
