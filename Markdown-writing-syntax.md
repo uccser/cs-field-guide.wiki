@@ -15,8 +15,6 @@ Create headings using `#` before the heading text, the number of `#` states the 
 ###### Heading 6
 ```
 
----
-
 # H1
 ## H2
 ### H3
@@ -37,8 +35,6 @@ Strong emphasis, aka bold, with **asterisks**.
 
 Strikethrough uses two tildes. ~~Scratch this.~~
 ```
-
----
 
 Emphasis, aka italics, with *asterisks*.
 
@@ -61,8 +57,6 @@ Lists can be created by starting each line with a `-` for unordered lists or `1.
 2. Item 2
 3. Item 3
 ```
-
----
 
 - Item 1
 - Item 2
@@ -87,8 +81,6 @@ Nested lists can be created by indenting each level by 2 spaces.
 3. Item 3
 ```
 
----
-
 1. Item 1
   1. A corollary to the above item, indented by 2 spaces.
   2. Yet another point to consider.
@@ -102,23 +94,109 @@ Nested lists can be created by indenting each level by 2 spaces.
 
 ### Links
 
+There are several links that may be used:
+
+- Internal links
+  - Chapter links
+  - Chapter subsection links
+  - Appendix links
+- External links
+- Glossary links
+- Image links
+
+The general syntax for links is `[link text](link url)` where `link text` is the text to be displayed in the document, and `link url` is the destination of the link.
+
+#### Internal links
+
+These are links to pages within the Computer Science Field Guide. These links will not work when viewed in the Github Markdown renderer, however will function properly when run through the guide generator. For inter
+
+##### Chapters
+
+You can refer to a chapter page by writing the chapter name with `.html` at the end. The chapter name is converted to lowercase, with spaces replaced with underscores and punctuation removed. See the examples below:
+
 ```no-highlight
-[I'm an inline-style link](https://www.google.com)
-
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
-
-[I'm a relative reference to a repository file](../blob/master/LICENSE.md)
+Check out the [Algorithms chapter](algorithms.html).
+Check out the [Network Communication Protocols chapter](network_communication_protocols.html).
 ```
 
----
+*Note these links will not work on Github*
 
-[I'm an inline-style link](https://www.google.com)
+Check out the [Algorithms chapter](algorithms.html).
 
-[I'm an inline-style link with title](https://www.google.com "Google's Homepage")
-
-[I'm a relative reference to a repository file](../blob/master/LICENSE.md)
+Check out the [Network Communication Protocols chapter](network_communication_protocols.html).
 
 ---
+
+##### Chapter Subsections
+
+You can refer to a subsection on a chapter page by following the same chapter syntax and then adding the subsection name at the end with a `#` separator, see examples below. All headers are subsections that have a link that can be linked to (called an anchor link). The subsection name is converted to lowercase, with spaces replaced with underscores and punctuation removed.
+
+```no-highlight
+Check out the [searching section](algorithms.html#searching) in the Algorithms chapter.
+```
+
+*Note this link will not work on Github*
+
+Check out the [searching section](algorithms.html#searching) in the Algorithms chapter.
+
+---
+
+##### Appendices
+
+The full link must given for appendices (due to the large range):
+
+```no-highlight
+Check out the [Assessment Overview](/appendices/assessment_guides/new_zealand/assessment_guide_level_1_introduction.html).
+```
+
+*Note this link will not work on Github*
+
+Check out the [Assessment Overview](/appendices/assessment_guides/new_zealand/assessment_guide_level_1_introduction.html).
+
+---
+
+#### External links
+
+These are links to websites that are not a part of the Computer Science Field Guide. The URL should include the `http://` or `https://` as required.
+
+```no-highlight
+Check out [Google's website](https://www.google.com).
+```
+
+Check out [Google's website](https://www.google.com).
+
+---
+
+##### Glossary links
+
+You can refer to a glossary term by linking to `glossary.html` and then including the glossary entry after a `#`. The glossary term is converted to lowercase, with spaces replaced with underscores and punctuation removed. Note the link text and the glossary term do not need to match. See the example below:
+
+```no-highlight
+Find out more about [HyperText documents](glossary.html#hypertext) in the glossary.
+```
+
+*Note this link will not work on Github*
+
+Find out more about [HyperText documents](glossary.html#hypertext) in the glossary.
+
+---
+
+##### Image links
+
+You can link an image to a specific URL using the basic link syntax with the image syntax within the square brackets. See the example below:
+
+```no-highlight
+Enjoy this amusing XKCD comic on Python.
+
+[{image xkcd_python.png](http://xkcd.com/353/)
+```
+
+Enjoy this amusing XKCD comic on Python.
+
+![http://imgs.xkcd.com/comics/python.png](http://xkcd.com/353/)
+
+---
+
 
 ### Code
 
