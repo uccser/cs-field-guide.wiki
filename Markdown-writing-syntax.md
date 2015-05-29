@@ -347,9 +347,19 @@ s & 0 \\
 
 *Requires documentation*
 
-### Links to files/glossary
+### Links to files
 
-*Requires documentation*
+#### Link to fil
+
+This is a link to a [test file](files/test-file.pdf).
+
+#### Link download button
+
+Use the following line to create a download button for the given file.
+
+```
+{file test-file.pdf}
+```
 
 ## Markdown syntax to avoid
 
