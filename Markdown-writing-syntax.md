@@ -349,9 +349,13 @@ s & 0 \\
 
 ### Links to files
 
-#### Link to fil
+#### Link to file
 
 This is a link to a [test file](files/test-file.pdf).
+
+```
+This is a link to a [test file](files/test-file.pdf).
+```
 
 #### Link download button
 
