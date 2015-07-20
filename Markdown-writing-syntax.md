@@ -345,7 +345,20 @@ s & 0 \\
 
 ### Interactives
 
-*Requires documentation*
+The following text can include an interactive into the project:
+
+```
+{interactive_inpage network_simulation}
+{interactive_external network_simulation}
+{interactive_external searching_boxes title="Searching Boxes - Part 1" parameters="max=2"}
+```
+
+The text follows the following syntax:
+
+1. `interactive_inpage` for interactives to display in the page or `interactive_external` for a link to run the interactive in a new window.
+2. The interactive's folder name, listed in the interactives folder.
+3. Optional - The `title` parameter for the text to a external interactive.
+4. Optional - The `parameters` parameter will be passed through the link to a external interactive.
 
 ### Links to files
 
