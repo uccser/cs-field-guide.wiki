@@ -49,7 +49,7 @@ The `index.html` contains links to the necessary CSS & JS files, with some set u
 
 ### Creating inpage interactive with template
 
-To create an inpage interactive, use the template folder and add your HTML within the inpage interactive start and end comments. When you create new CSS or JS files, these should be stored in the appropriate folders and included into your interactive within the start and end comments. Only HTML within the start and end comments are copied into the chapters when required inpage.
+To create an inpage interactive, copy the `base-files` folder and add your HTML within the start and end comments of the `index.html` file. When you create new CSS or JS files, these should be stored in the appropriate folders and included into your interactive within the start and end comments. Only HTML within the `<div class="interactive">` are copied, so only add HTML within the start and end comments.
 
 ### Creating external interactive with template
 
