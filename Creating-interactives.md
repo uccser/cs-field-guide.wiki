@@ -13,21 +13,21 @@ We have two types of interactives within the guide:
 
 A completed interactive requires the following to be included in the master branch of the repository:
 - The interactive is primarily written in JS, HTML, and CSS.
-- Extra libraries/scripts that have been used have been used and attributed correctly.
-- The main file of the interactive should have the same name as its folder (for example the deceiver interactive's main file is `deceiver.html`).
+- Extra libraries/scripts that have been used have been used and attributed correctly in the `permissions.conf` folder.
+- The main file of the interactive must be `index.html`.
 - An `README.md` file explaining the interactive, linking to any necessary wiki pages.
-- A `languages.csv` file for text translations, provided by a language code (see [list of language codes](http://www.w3schools.com/tags/ref_language_codes.asp)).
 - The interactive should be within a `<div>` with class `interactive` (see templates below).
 - Be easily accessible on desktop and mobile, or show a disclaimer that it is suited for desktop use only.
 - Abides by the repository contribution style guidelines.
-- Uses Bootstrap for responsive design.
+- Uses Foundation for responsive design.
+- TO BE CONFIRMED - A `languages.csv` file for text translations, provided by a language code (see [list of language codes](http://www.w3schools.com/tags/ref_language_codes.asp)).
 
 For external interactives:
-- Accept a URL parameter `lang` for the current language (example `?lang=de`) that sets the interactive's language to the given value. If the translation for the interactive is not available, it defaults to English.
 - Requires a thumbnail image showing the interactive in action. The file needs to be named as `thumbnail.png`, `thumbnail.jpg`, or `thumbnail.jpeg` (ordered by preference). The image should be at least 900px wide, and of moderate quality (small size is more important than quality).
+- TO BE CONFIRMED - Accept a URL parameter `lang` for the current language (example `?lang=de`) that sets the interactive's language to the given value. If the translation for the interactive is not available, it defaults to English.
 
 For inpage interactives:
-- Set the interactive's language using the HTML lang attribute (can be retrieved with JavaScript using `document.documentElement.lang`). If the translation for the interactive is not available, it defaults to English.
+- TO BE CONFIRMED - Set the interactive's language using the HTML lang attribute (can be retrieved with JavaScript using `document.documentElement.lang`). If the translation for the interactive is not available, it defaults to English.
 
 ## Interactive template
 
