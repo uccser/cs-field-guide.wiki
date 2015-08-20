@@ -1,1 +1,1 @@
-*Note: Documentation is still a work in progress*
+**Note:** Documentation is still a work in progress as we approach v2.0 release in Dec 2015.
