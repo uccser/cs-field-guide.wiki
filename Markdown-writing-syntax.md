@@ -368,7 +368,32 @@ s & 0 \\
 
 ### Images
 
-*Requires documentation*
+The following text can be used to include images into the project:
+
+```
+{image face.png}
+{image face.png wrap="left_wrap"}
+{image face.png wrap="right_wrap" alt="This shows a face"}
+```
+
+The text follows the following syntax:
+
+1. The word `image`.
+2. The image's file name, stored in the images folder.
+3. Optional - The `wrap` parameter for the image.
+4. Optional - The `alt` parameter for description text of the image.
+
+A set of images can be included and displayed side by side using the following syntax:
+
+```
+{image-set}
+{image example-1.png}
+{image example-2.png}
+{image example-3.png alt="This is a description"}
+{image-set end}
+```
+
+The wrap parameter is ignored in an `image-set`.
 
 ### Interactives
 
