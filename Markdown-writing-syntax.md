@@ -1,5 +1,32 @@
 This article describes the syntax required for writing Markdown files within the CSFG project. The files use [Markdown](http://daringfireball.net/projects/markdown/) for basic elements, however we have implemented our own syntax for some extra CSFG specific features (which are converted to HTML with our own parser).
 
+## Table of Contents
+
+- [Headers](#headers)
+- [Emphasis](#emphasis)
+- [Lists](#lists)
+- [Links](#links)
+  - [Internal links](#internal-links)
+    - [Chapter links](#chapters)
+    - [Chapter subsection links](#chapter-subsections)
+    - [Appendix links](#appendices)
+  - [External links](#external-links)
+  - [Glossary links](#glossary-links)
+  - [Image links](#image-links)
+- [Code](#code)
+- [Tables](#tables)
+- [Blockquotes](#blockquotes)
+- [Horizontal Rule](#horizontal-rule)
+- [Line Breaks](#line-breaks)
+- [Math](#math)
+- [Videos](#videos)
+- [Images](#images)
+- [Interactives](#interactives)
+- [Files](#files)
+- [Markdown syntax to avoid](#markdown-syntax-to-avoid)
+- [Philosophy for syntax](#philosophy-for-syntax)
+
+
 ## Writing syntax
 
 ### Headers
@@ -360,7 +387,7 @@ The text follows the following syntax:
 3. Optional - The `title` parameter for the text to a external interactive.
 4. Optional - The `parameters` parameter will be passed through the link to a external interactive.
 
-### Links to files
+### Files
 
 #### Link to file
 
