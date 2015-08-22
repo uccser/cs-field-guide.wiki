@@ -428,7 +428,10 @@ Use the following line to create a download button for the given file.
 
 ```
 {file test-file.pdf}
+{file test-file.pdf text="Python Test File"}
 ```
+
+Optional - The `text` parameter for the text on the download button.
 
 ## Markdown syntax to avoid
 
