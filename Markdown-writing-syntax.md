@@ -411,6 +411,7 @@ The text follows the following syntax:
 2. The interactive's folder name, listed in the interactives folder.
 3. Optional - The `title` parameter for the text to a external interactive.
 4. Optional - The `parameters` parameter will be passed through the link to a external interactive.
+5. Optional - The `thumbnail` parameter for an alternative thumbnail for the external interactive link. When not provided, it defaults to the `thumbnail.png` image within the interactive's folder. The alternative thumbnail must be stored in the interactive folder.
 
 ### Files
 
