@@ -403,6 +403,7 @@ The following text can include an interactive into the project:
 {interactive-inpage network-simulation}
 {interactive-external network-simulation}
 {interactive-external searching-boxes title="Searching Boxes - Part 1" parameters="max=2"}
+{interactive-iframe parameters="max=2"}
 ```
 
 The text follows the following syntax:
@@ -412,6 +413,11 @@ The text follows the following syntax:
 3. Optional - The `title` parameter for the text to a external interactive.
 4. Optional - The `parameters` parameter will be passed through the link to a external interactive.
 5. Optional - The `thumbnail` parameter for an alternative thumbnail for the external interactive link. When not provided, it defaults to the `thumbnail.png` image within the interactive's folder. The alternative thumbnail must be stored in the interactive folder.
+
+The `iframe` version requires the interactive to contain:
+
+1. `data-iframe-height` attribute on the largest element in the interactive (most likely the `row` tag from the interactive template).
+2. `<script src="../base-files/js/iframeResizer.contentWindow.min.js"></script>` at the end of the `body` element.
 
 ### Files
 
