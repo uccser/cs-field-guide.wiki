@@ -1,8 +1,3 @@
-# CS Field Guide Wiki
+# Wiki
 
-Welcome to the cs-field-guide wiki, the home of documentation for this project!
-
-## Contributing Pages
-
-- [[Markdown writing syntax]]
-- [[Style guide]]
+The wiki has been moved to the `docs` folder of the repository.
