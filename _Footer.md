@@ -1,1 +1,1 @@
-**Note:** Documentation is still a work in progress as we approach v2.0 release in Dec 2015.
+**Note:** Documentation has been moved to the `docs` folder of the repository.
